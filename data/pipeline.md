@@ -7094,6 +7094,8 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4495620040 | STRUT SUPPORT SYSTEMS INDIA | Product Manager | posted=2026-11-29
 - [ ] https://www.linkedin.com/jobs/view/4495610320 | Techfully | Senior Product Manager – Insurance Technology (P&C) | posted=2026-11-29
 
+- [ ] https://www.linkedin.com/jobs/view/4494503016 | SIDDHAYU PHARMA PRIVATE LIMITED | Group Product Manager CNS | posted=2026-11-29
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

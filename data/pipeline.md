@@ -7104,6 +7104,8 @@ Pune, India | posted=2026-06-28
 - [ ] https://job-boards.greenhouse.io/sonicwall/jobs/8430342 | SonicWall | Principal Product Manager- SD-WAN & SASE ((SMB & Channel Solutions)) | posted=2026-11-30
 - [ ] https://jobs.lever.co/musixmatch/d821a62b-ff13-4b57-9c0b-51e49a43eb88 | Musixmatch | Product Manager, Royalties (AI-first) | posted=2026-11-30
 
+- [ ] https://stripe.com/jobs/search?gh_jid=8422270 | Stripe | Staff Product Manager, Experimental Projects | posted=2026-12-01
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

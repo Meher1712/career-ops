@@ -7099,6 +7099,11 @@ Pune, India | posted=2026-06-28
 - [ ] https://job-boards.greenhouse.io/glance/jobs/8276036 | Glance | Senior Product Manager | posted=2026-11-30
 - [ ] https://api.smartrecruiters.com/v1/companies/Entain/postings/744000164227959 | Entain India | Product Manager | posted=2026-11-30
 
+- [ ] https://job-boards.greenhouse.io/sumologic/jobs/8411375 | Sumo Logic | Principal Product Manager | posted=2026-11-30
+- [ ] https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984 | Gushwork | Associate Product Manager | posted=2026-11-30
+- [ ] https://job-boards.greenhouse.io/sonicwall/jobs/8430342 | SonicWall | Principal Product Manager- SD-WAN & SASE ((SMB & Channel Solutions)) | posted=2026-11-30
+- [ ] https://jobs.lever.co/musixmatch/d821a62b-ff13-4b57-9c0b-51e49a43eb88 | Musixmatch | Product Manager, Royalties (AI-first) | posted=2026-11-30
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

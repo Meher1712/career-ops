@@ -1,33 +1,12 @@
 {
-  "generated_at": "2026-12-01T04:43:33.066Z",
+  "generated_at": "2026-12-01T23:54:46.855Z",
   "jobs": [
     {
       "n": 1,
-      "title": "Principal Product Manager",
-      "company": "Sumo Logic",
-      "location": "Remote USA",
-      "url": "https://job-boards.greenhouse.io/sumologic/jobs/8411375"
-    },
-    {
-      "n": 2,
-      "title": "Associate Product Manager",
-      "company": "Gushwork",
-      "location": "Bengaluru",
-      "url": "https://jobs.lever.co/gushwork/229de84f-34fb-45c2-9ec7-b3bb4abd0984"
-    },
-    {
-      "n": 3,
-      "title": "Principal Product Manager- SD-WAN & SASE ((SMB & Channel Solutions))",
-      "company": "SonicWall",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/sonicwall/jobs/8430342"
-    },
-    {
-      "n": 4,
-      "title": "Product Manager, Royalties (AI-first)",
-      "company": "Musixmatch",
-      "location": "Bologna or Remote (Italy)",
-      "url": "https://jobs.lever.co/musixmatch/d821a62b-ff13-4b57-9c0b-51e49a43eb88"
+      "title": "Staff Product Manager, Experimental Projects",
+      "company": "Stripe",
+      "location": "San Francisco, New York, Seattle, US - Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8422270"
     }
   ]
 }

@@ -1,12 +1,47 @@
 {
-  "generated_at": "2026-12-01T23:54:46.855Z",
+  "generated_at": "2026-12-03T02:23:30.413Z",
   "jobs": [
     {
       "n": 1,
-      "title": "Staff Product Manager, Experimental Projects",
-      "company": "Stripe",
-      "location": "San Francisco, New York, Seattle, US - Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8422270"
+      "title": "Sr. Product Manager I ",
+      "company": "Smartsheet",
+      "location": "Bangalore, INDIA",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8438469"
+    },
+    {
+      "n": 2,
+      "title": "Regional Product Manager - LatAm",
+      "company": "OpenFX",
+      "location": "São Paulo or Remote (Brazil)",
+      "url": "https://job-boards.greenhouse.io/openfx/jobs/5499310008"
+    },
+    {
+      "n": 3,
+      "title": "Lead Product Manager",
+      "company": "Nielsen",
+      "location": "Bengaluru, in",
+      "url": "https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017179226"
+    },
+    {
+      "n": 4,
+      "title": "Associate Product Manager, Learn",
+      "company": "Karya",
+      "location": "Bengaluru ",
+      "url": "https://job-boards.greenhouse.io/karya/jobs/5498605008"
+    },
+    {
+      "n": 5,
+      "title": "Lead Product Manager",
+      "company": "Jobgether",
+      "location": "India",
+      "url": "https://jobs.lever.co/jobgether/238bee7c-ee74-4cc8-a0b7-946742376a4f"
+    },
+    {
+      "n": 6,
+      "title": "Senior Product Manager",
+      "company": "Jobgether",
+      "location": "India",
+      "url": "https://jobs.lever.co/jobgether/b8c59718-3c39-47b8-97f3-28f46d402855"
     }
   ]
 }

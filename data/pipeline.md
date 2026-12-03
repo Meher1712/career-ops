@@ -7106,6 +7106,13 @@ Pune, India | posted=2026-06-28
 
 - [ ] https://stripe.com/jobs/search?gh_jid=8422270 | Stripe | Staff Product Manager, Experimental Projects | posted=2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8438469 | Smartsheet | Sr. Product Manager I  | posted=2026-12-02
+- [ ] https://job-boards.greenhouse.io/openfx/jobs/5499310008 | OpenFX | Regional Product Manager - LatAm | posted=2026-12-02
+- [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017179226 | Nielsen | Lead Product Manager | posted=2026-12-02
+- [ ] https://job-boards.greenhouse.io/karya/jobs/5498605008 | Karya | Associate Product Manager, Learn | posted=2026-12-01
+- [ ] https://jobs.lever.co/jobgether/238bee7c-ee74-4cc8-a0b7-946742376a4f | Jobgether | Lead Product Manager | posted=2026-12-02
+- [ ] https://jobs.lever.co/jobgether/b8c59718-3c39-47b8-97f3-28f46d402855 | Jobgether | Senior Product Manager | posted=2026-12-02
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

@@ -7134,6 +7134,9 @@ Pune, India | posted=2026-06-28
 - [ ] https://job-boards.greenhouse.io/appian/jobs/8280913 | Appian | Senior Product Manager | posted=2026-12-04
 - [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017239676 | Nielsen | Senior Product Manager I | posted=2026-12-04
 
+- [ ] https://job-boards.greenhouse.io/found/jobs/4760900005 | Found By Few | Senior Product Manager - Growth | posted=2026-12-04
+- [ ] https://careers.toasttab.com/jobs?gh_jid=8442991 | Toast | Senior Product Manager - Segment Lead  | posted=2026-12-04
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

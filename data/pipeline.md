@@ -7121,6 +7121,19 @@ Pune, India | posted=2026-06-28
 - [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017207616 | Nielsen | Senior Product Manager, Sports Products | posted=2026-12-03
 - [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017207485 | Nielsen | Senior Director, Product Management | posted=2026-12-03
 
+- [ ] https://www.linkedin.com/jobs/view/4498522849 | Amazon | Sr. Product Manager, Seller Performance, External Fulfillment | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4472635594 | Arcadia | Senior Product Manager | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4498168748 | ServiceNow | Sr Staff Inbound Product Manager | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4490571998 | Ethos | Senior CX Operations Product Manager | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4481171308 | Birlasoft | ITSM/ ESM Product Owner | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4498525434 | Vertiv | Sr. Manager Product Management | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4498531773 | Amazon | Sr Product Manager - Tech, Basket Building | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4498547225 | Kissht | Product Manager | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4497537028 | Meritto | Product Manager(B2B-Mobile App) | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4498541603 | Uplers | Director - Product Management | posted=2026-12-04
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8280913 | Appian | Senior Product Manager | posted=2026-12-04
+- [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017239676 | Nielsen | Senior Product Manager I | posted=2026-12-04
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

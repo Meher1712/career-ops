@@ -7113,6 +7113,14 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.lever.co/jobgether/238bee7c-ee74-4cc8-a0b7-946742376a4f | Jobgether | Lead Product Manager | posted=2026-12-02
 - [ ] https://jobs.lever.co/jobgether/b8c59718-3c39-47b8-97f3-28f46d402855 | Jobgether | Senior Product Manager | posted=2026-12-02
 
+- [ ] https://www.linkedin.com/jobs/view/4495762813 | JioHotstar | Staff Product Manager, Fan Engagement | posted=2026-12-04
+- [ ] https://www.linkedin.com/jobs/view/4495765794 | Anand Rathi Share and Stock Brokers Ltd | Investment Product Manager | posted=2026-12-04
+- [ ] https://job-boards.greenhouse.io/zinnia/jobs/4725988006 | Zinnia | Associate Product Manager II | posted=2026-12-03
+- [ ] https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8951038002 | Bottomline | Product Manager | posted=2026-12-03
+- [ ] https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8951040002 | Bottomline | Senior Product Manager | posted=2026-12-03
+- [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017207616 | Nielsen | Senior Product Manager, Sports Products | posted=2026-12-03
+- [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017207485 | Nielsen | Senior Director, Product Management | posted=2026-12-03
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

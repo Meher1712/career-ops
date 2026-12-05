@@ -7137,6 +7137,18 @@ Pune, India | posted=2026-06-28
 - [ ] https://job-boards.greenhouse.io/found/jobs/4760900005 | Found By Few | Senior Product Manager - Growth | posted=2026-12-04
 - [ ] https://careers.toasttab.com/jobs?gh_jid=8442991 | Toast | Senior Product Manager - Segment Lead  | posted=2026-12-04
 
+- [ ] https://www.linkedin.com/jobs/view/4480042891 | HighLevel | Sr. Product Manager - Reputation Management | posted=2026-12-05
+- [ ] https://www.linkedin.com/jobs/view/4498898007 | Q4 | Principal Product Manager, Data & Platform (India) | posted=2026-12-05
+- [ ] https://www.linkedin.com/jobs/view/4498894606 | Dr. Reddy's Laboratories | Principal Product Manager - MES | posted=2026-12-05
+- [ ] https://www.linkedin.com/jobs/view/4497737357 | Orokyn | Product Manager - Community Engagement | posted=2026-12-05
+- [ ] https://www.linkedin.com/jobs/view/4463022334 | Bridgestone Americas | Product Owner | posted=2026-12-05
+- [ ] https://www.linkedin.com/jobs/view/4497731853 | Cybrilla | Associate Product Manager | posted=2026-12-05
+- [ ] https://www.linkedin.com/jobs/view/4497739292 | ElevateIQ University | Associate Product Manager | posted=2026-12-05
+- [ ] https://jobs.lever.co/jobgether/7596d4bb-b0de-4c8e-906d-5c918f76a818 | Jobgether | AI Product Manager | posted=2026-12-04
+- [ ] https://jobs.lever.co/jobgether/1bcf083e-88a8-4948-959c-f59b48922a70 | Jobgether | Product Manager | posted=2026-12-04
+- [ ] https://jobs.lever.co/jobgether/8e5624a2-a211-4ff1-b941-e785137011e8 | Jobgether | Senior Product Manager | posted=2026-12-04
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576 | Salesforce | Product Management Director (Employee Service) | posted=2026-12-02
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

@@ -7149,6 +7149,9 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.lever.co/jobgether/8e5624a2-a211-4ff1-b941-e785137011e8 | Jobgether | Senior Product Manager | posted=2026-12-04
 - [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576 | Salesforce | Product Management Director (Employee Service) | posted=2026-12-02
 
+- [ ] https://www.linkedin.com/jobs/view/4483101965 | Experity | Product Owner II - Data | posted=2026-12-06
+- [ ] https://www.linkedin.com/jobs/view/4497774984 | TIAA | Associate Product Owner | posted=2026-12-06
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

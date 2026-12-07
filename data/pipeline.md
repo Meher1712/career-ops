@@ -7152,6 +7152,24 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4483101965 | Experity | Product Owner II - Data | posted=2026-12-06
 - [ ] https://www.linkedin.com/jobs/view/4497774984 | TIAA | Associate Product Owner | posted=2026-12-06
 
+- [ ] https://www.linkedin.com/jobs/view/4499263299 | Ensemble Global | Senior Product Manager, Product Management | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4499245689 | Amazon | Senior Product Manager, ROW (Rest Of World- APAC, LATAM, MENA) First Mile Product | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4498456326 | Schneider Electric | Principal Global Product Manager | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4496462390 | Mastercard | Lead Product Manager- Technical | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4499253537 | ANSR | Principal Product Owner, IT [T500-31353] | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4496469013 | enreap | Product Manager | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4499250608 | The Premier Consultants ( Recruitment Company ) | Product Manager - Capital Market | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4490284757 | People Inc. | Senior Product Manager, 1 | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4498467268 | Prismforce | Product Manager – AI/ML Products & Data Analytics | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4499268103 | WapHire | Kirana Club : Product Manager II - Commerce | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4499262169 | HuntingCube | Product Manager | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4496454706 | Tripmartz.com | Technical Product Manager – Corporate Travel Technology | posted=2026-12-07
+- [ ] https://www.linkedin.com/jobs/view/4491507062 | Trellix | Product Manager II | posted=2026-12-07
+- [ ] https://job-boards.greenhouse.io/capco/jobs/8420043 | Capco | Product Owner-Insurance | posted=2026-12-07
+- [ ] https://job-boards.greenhouse.io/axicorpfinancialservicesptyltd/jobs/5318254007 | Axi | (Senior) Technical Product Manager – AI Platforms | posted=2026-12-07
+- [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017270166 | Nielsen | Product Manager | posted=2026-12-07
+- [ ] https://jobs.lever.co/coupa/2f847606-67f1-4510-85e8-658acc786ec0 | Coupa | Principal Product Manager | posted=2026-12-03
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

@@ -7176,6 +7176,14 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.lever.co/jobgether/68005171-2ea6-4527-b6b8-e2e1d741fff3 | Jobgether | Product Manager | posted=2026-12-07
 - [ ] https://jobs.lever.co/jobgether/d45b5cb2-12c8-416b-9468-8eb5fe181f82 | Jobgether | Product Manager (Agentic AI) | posted=2026-12-07
 
+- [ ] https://jobs.solarwinds.com/job-detail/?gh_jid=4746003005&gh_jid=4746003005 | SolarWinds | Product Manager - Database Observability | posted=2026-12-08
+- [ ] https://job-boards.greenhouse.io/dunnhumby/jobs/8209609003 | dunnhumby | Product Manager | posted=2026-12-08
+- [ ] https://jobs.lever.co/z1tech/2f1c2593-c765-4bdc-b7dd-e1cd1a3d5afb | Z1 Tech | Associate - Product Management | posted=2026-12-08
+- [ ] https://jobs.lever.co/jobgether/f6a45f8a-8854-4a5c-968b-36c8094c422f | Jobgether | Product Manager [IC5] | posted=2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/4482956019 | IDFC FIRST Bank | Senior Digital Product Manager I | posted=2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/4499886412 | Ensemble Global | Lead Product Manager | posted=2026-12-08
+- [ ] https://www.linkedin.com/jobs/view/4498699456 | INNOVATION ROOTS ® | Product Manager | posted=2026-12-08
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

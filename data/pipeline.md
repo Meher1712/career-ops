@@ -7170,6 +7170,12 @@ Pune, India | posted=2026-06-28
 - [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017270166 | Nielsen | Product Manager | posted=2026-12-07
 - [ ] https://jobs.lever.co/coupa/2f847606-67f1-4510-85e8-658acc786ec0 | Coupa | Principal Product Manager | posted=2026-12-03
 
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8441685 | InMobi Advertising | Group Product Manager, CTV | posted=2026-12-07
+- [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017280506 | Nielsen | Lead Product Manager - Technical Product and Backend Platform | posted=2026-12-07
+- [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017279946 | Nielsen | Lead Product Manager - Sports Media Valuation Methodology | posted=2026-12-07
+- [ ] https://jobs.lever.co/jobgether/68005171-2ea6-4527-b6b8-e2e1d741fff3 | Jobgether | Product Manager | posted=2026-12-07
+- [ ] https://jobs.lever.co/jobgether/d45b5cb2-12c8-416b-9468-8eb5fe181f82 | Jobgether | Product Manager (Agentic AI) | posted=2026-12-07
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

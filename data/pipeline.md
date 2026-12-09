@@ -7184,6 +7184,25 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4499886412 | Ensemble Global | Lead Product Manager | posted=2026-12-08
 - [ ] https://www.linkedin.com/jobs/view/4498699456 | INNOVATION ROOTS ® | Product Manager | posted=2026-12-08
 
+- [ ] https://www.linkedin.com/jobs/view/4490705911 | Prime Video & Amazon MGM Studios | Senior Product Manager, PV Commerce & Int'l Product | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4475852136 | Addepar | Sr. Product Manager - Trading | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4497047256 | Amazon | Sr Product Manager - Tech, IES AFS | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4495559568 | Amazon | Sr. Product Manager, WW MFN CSBA | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4499363925 | Qualcomm | Senior Android SW Product Manager | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4492071777 | Amazon Business | Senior Product Manager Technical | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4490321867 | Amazon Business | Sr. Product Manager, IN Prime | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4497974992 | Optum | Senior Digital Product Manager, | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4497987610 | EY | Product Manager-Customer Contact Experience Services | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4492011866 | Myntra | Product Manager 3 | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4499423063 | Amazon | Senior Product Manager, Technical | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4490705860 | Amazon | Sr. Product Manager - Technical, Amazon Business | posted=2026-12-09
+- [ ] https://www.linkedin.com/jobs/view/4497990532 | GSK | Senior Principal - Product Owner Cloud Network | posted=2026-12-09
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410783 | InMobi Advertising | Group Product Manager – Ads Intelligence Platform (ML) | posted=2026-12-09
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410796 | InMobi Advertising | Product Manager – Ads Data Platform | posted=2026-12-09
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410724 | InMobi Advertising | Product Manager- Ad Supply Platform | posted=2026-12-09
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410755 | InMobi Advertising | Senior Product Manager- Ad Experiences Platform | posted=2026-12-09
+- [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017330236 | Nielsen | Senior Director, Product Management | posted=2026-12-09
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

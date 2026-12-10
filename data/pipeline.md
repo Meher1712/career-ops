@@ -7203,6 +7203,12 @@ Pune, India | posted=2026-06-28
 - [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410755 | InMobi Advertising | Senior Product Manager- Ad Experiences Platform | posted=2026-12-09
 - [ ] https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings/3743990017330236 | Nielsen | Senior Director, Product Management | posted=2026-12-09
 
+- [ ] https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6 | Meesho | Product Manager II - Voice AI | posted=2026-12-10
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8305268 | Appian | Senior Product Manager | posted=2026-12-10
+- [ ] https://job-boards.greenhouse.io/fourkites/jobs/8473758 | FourKites | VP Product, Global Movement | posted=2026-12-10
+- [ ] https://jobs.lever.co/jobgether/7c253938-33bd-48b5-a405-fc9dadc344e8 | Jobgether | Product Manager, Weather Data Systems | posted=2026-12-10
+- [ ] https://jobs.lever.co/jobgether/0e2fb598-83d3-44de-8169-8a105b806519 | Jobgether | Senior Product Manager - Social Trading | posted=2026-12-10
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

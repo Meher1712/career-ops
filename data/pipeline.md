@@ -7209,6 +7209,11 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.lever.co/jobgether/7c253938-33bd-48b5-a405-fc9dadc344e8 | Jobgether | Product Manager, Weather Data Systems | posted=2026-12-10
 - [ ] https://jobs.lever.co/jobgether/0e2fb598-83d3-44de-8169-8a105b806519 | Jobgether | Senior Product Manager - Social Trading | posted=2026-12-10
 
+- [ ] https://www.digicert.com/careers/?gh_jid=8970419002 | Digicert | Product Manager, DNS | posted=2026-12-11
+- [ ] https://careers.toasttab.com/jobs?gh_jid=8428702 | Toast | Senior Product Manager, New Ventures | posted=2026-12-11
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415 | Salesforce | Solution Builder (Strategic Builder) | posted=2026-12-11
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Technical-Builder-_JR371416 | Salesforce | Solution Builder (Technical Builder) | posted=2026-12-11
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

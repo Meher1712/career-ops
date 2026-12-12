@@ -7214,6 +7214,12 @@ Pune, India | posted=2026-06-28
 - [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415 | Salesforce | Solution Builder (Strategic Builder) | posted=2026-12-11
 - [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Technical-Builder-_JR371416 | Salesforce | Solution Builder (Technical Builder) | posted=2026-12-11
 
+- [ ] https://www.linkedin.com/jobs/view/4492938793 | Microsoft | Senior Product Manager | posted=2026-12-12
+- [ ] https://www.linkedin.com/jobs/view/4499570446 | Ferring Pharmaceuticals | Product Manager / Senior Product Manager | posted=2026-12-12
+- [ ] https://www.linkedin.com/jobs/view/4500569985 | Agility Elektrotekniks Pvt Ltd | Product Manager | posted=2026-12-12
+- [ ] https://job-boards.greenhouse.io/coherehealth/jobs/8229252003 | Cohere Health | Senior Product Manager | posted=2026-12-12
+- [ ] https://jobs.lever.co/jobgether/acd95970-5dac-4e6b-82e3-85d2c2b3325c | Jobgether | Sr. Product Manager, Account Management | posted=2026-12-11
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

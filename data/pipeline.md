@@ -7220,6 +7220,8 @@ Pune, India | posted=2026-06-28
 - [ ] https://job-boards.greenhouse.io/coherehealth/jobs/8229252003 | Cohere Health | Senior Product Manager | posted=2026-12-12
 - [ ] https://jobs.lever.co/jobgether/acd95970-5dac-4e6b-82e3-85d2c2b3325c | Jobgether | Sr. Product Manager, Account Management | posted=2026-12-11
 
+- [ ] https://www.linkedin.com/jobs/view/4501797042 | Wells Fargo | Data Product Management Consultant | posted=2026-12-13
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

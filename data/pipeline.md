@@ -7222,6 +7222,15 @@ Pune, India | posted=2026-06-28
 
 - [ ] https://www.linkedin.com/jobs/view/4501797042 | Wells Fargo | Data Product Management Consultant | posted=2026-12-13
 
+- [ ] https://www.linkedin.com/jobs/view/4502212999 | Amazon | Sr.Product Manager - Tech, Trustworthy Shopping Experience - Ops | posted=2026-12-14
+- [ ] https://www.linkedin.com/jobs/view/4502237051 | IKEA | Product Owner - SuccessFactors Talent Management (PMGM) | posted=2026-12-14
+- [ ] https://www.linkedin.com/jobs/view/4501270290 | Equifax | Technical Delivery Consultant Product Owner | posted=2026-12-14
+- [ ] https://www.linkedin.com/jobs/view/4500321515 | Magma Consultancy | Founder’s Office – Strategy & AI Product | US EST Hours | posted=2026-12-14
+- [ ] https://www.linkedin.com/jobs/view/4493673499 | Birla Opus | Product Manager WP & Primer | posted=2026-12-14
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Technical-Builder----MUM_JR371414 | Salesforce | Solution Builder (Technical Builder) _ MUM | posted=2026-12-14
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Solution-Builder--Technical-Builder----BLR_JR371417 | Salesforce | Solution Builder (Technical Builder) - BLR | posted=2026-12-14
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Solution-Builder--Strategic-Builder--MUM_JR371412 | Salesforce | Solution Builder (Strategic Builder)_MUM | posted=2026-12-14
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

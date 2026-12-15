@@ -7231,6 +7231,15 @@ Pune, India | posted=2026-06-28
 - [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Solution-Builder--Technical-Builder----BLR_JR371417 | Salesforce | Solution Builder (Technical Builder) - BLR | posted=2026-12-14
 - [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Solution-Builder--Strategic-Builder--MUM_JR371412 | Salesforce | Solution Builder (Strategic Builder)_MUM | posted=2026-12-14
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8982284002 | GitLab | Staff Product Manager, AI Custom Models | posted=2026-12-15
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8987324002 | GitLab | Staff Product Manager, Authentication | posted=2026-12-15
+- [ ] https://www.linkedin.com/jobs/view/4500792368 | SCIKIQ | Product Manager | posted=2026-12-15
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8447758 | Twilio | Principal Product Manager | posted=2026-12-15
+- [ ] https://job-boards.greenhouse.io/ethoslife/jobs/8983832002 | Ethos | Senior Director, Product Management, Consumer (Bottom-Funnel) | posted=2026-12-15
+- [ ] https://jobs.lever.co/jobgether/26e120cb-6139-4995-8bb3-6f7f6ac0c264 | Jobgether | Content and AI Builder | posted=2026-12-14
+- [ ] https://jobs.lever.co/jobgether/83a4a933-32fc-4f6b-aeb4-64500d6cc2eb | Jobgether | Technical Product Manager | posted=2026-12-14
+- [ ] https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Solution-Builder--Technical-Builder----MUM_JR371414 | Salesforce | Solution Builder (Technical Builder) _ MUM | posted=2026-12-15
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

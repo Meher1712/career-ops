@@ -7242,6 +7242,9 @@ Pune, India | posted=2026-06-28
 
 - [ ] https://jobs.lever.co/jobgether/0d8a907c-f311-4cf3-ab1a-7be257525484 | Jobgether | Senior Director, Product Management | posted=2026-12-16
 
+- [ ] https://www.linkedin.com/jobs/view/4488406841 | Sophos | Product Manager | posted=2026-12-16
+- [ ] https://www.linkedin.com/jobs/view/4503289001 | Evolute Group | Manager_Business Product Management | posted=2026-12-16
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

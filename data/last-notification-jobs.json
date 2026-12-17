@@ -1,19 +1,47 @@
 {
-  "generated_at": "2026-12-16T22:38:56.438Z",
+  "generated_at": "2026-12-17T09:55:45.161Z",
   "jobs": [
     {
       "n": 1,
-      "title": "Product Manager",
-      "company": "Sophos",
-      "location": "India",
-      "url": "https://www.linkedin.com/jobs/view/4488406841"
+      "title": "Product Manager I",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/53005159-4003-4df0-b8ae-9b4455eaf41f"
     },
     {
       "n": 2,
-      "title": "Manager_Business Product Management",
-      "company": "Evolute Group",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4503289001"
+      "title": "Product Manager II",
+      "company": "Meesho",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b"
+    },
+    {
+      "n": 3,
+      "title": "Associate Product Manager",
+      "company": "Jobgether",
+      "location": "India",
+      "url": "https://jobs.lever.co/jobgether/6d9ba6f7-9de5-4ca9-9fa9-a74a866fd1f9"
+    },
+    {
+      "n": 4,
+      "title": "Product Manager",
+      "company": "Jobgether",
+      "location": "India",
+      "url": "https://jobs.lever.co/jobgether/7a42c588-4a32-4e44-9fc2-5930bce7a00b"
+    },
+    {
+      "n": 5,
+      "title": "Senior Product Manager",
+      "company": "Jobgether",
+      "location": "India",
+      "url": "https://jobs.lever.co/jobgether/2c5e3181-3f94-40a9-b7e1-513961fea3b1"
+    },
+    {
+      "n": 6,
+      "title": "Senior Product Manager, Cross Sell",
+      "company": "Ethos",
+      "location": "Remote US",
+      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8981177002"
     }
   ]
 }

@@ -7252,6 +7252,15 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.lever.co/jobgether/2c5e3181-3f94-40a9-b7e1-513961fea3b1 | Jobgether | Senior Product Manager | posted=2026-12-17
 - [ ] https://job-boards.greenhouse.io/ethoslife/jobs/8981177002 | Ethos | Senior Product Manager, Cross Sell | posted=2026-12-16
 
+- [ ] https://www.linkedin.com/jobs/view/4503715591 | Microsoft | Senior Product Manager | posted=2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/4479295351 | Sensata Technologies | Senior Product Manager, AI Portfolio, Product, & Value | posted=2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/4465007101 | WebPros | Product Manager - Comet | posted=2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/4501696852 | Candescent | Staff Product Manager - Cards(Banking) | posted=2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/4501698864 | Vodafone | GM - Product Manager | posted=2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/4499958681 | LinkedIn India Senior PM | Product Manager for Modular Switches | posted=2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/4501696851 | Candescent | Product Manager - Business Banking & Payment Rails (Money Movement) | posted=2026-12-17
+- [ ] https://www.linkedin.com/jobs/view/4502015127 | BT Group | Product Manager UC and Collaboration | posted=2026-12-17
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

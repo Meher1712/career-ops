@@ -7245,6 +7245,13 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4488406841 | Sophos | Product Manager | posted=2026-12-16
 - [ ] https://www.linkedin.com/jobs/view/4503289001 | Evolute Group | Manager_Business Product Management | posted=2026-12-16
 
+- [ ] https://jobs.lever.co/meesho/53005159-4003-4df0-b8ae-9b4455eaf41f | Meesho | Product Manager I | posted=2026-11-02
+- [ ] https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b | Meesho | Product Manager II | posted=2026-12-14
+- [ ] https://jobs.lever.co/jobgether/6d9ba6f7-9de5-4ca9-9fa9-a74a866fd1f9 | Jobgether | Associate Product Manager | posted=2026-12-17
+- [ ] https://jobs.lever.co/jobgether/7a42c588-4a32-4e44-9fc2-5930bce7a00b | Jobgether | Product Manager | posted=2026-12-17
+- [ ] https://jobs.lever.co/jobgether/2c5e3181-3f94-40a9-b7e1-513961fea3b1 | Jobgether | Senior Product Manager | posted=2026-12-17
+- [ ] https://job-boards.greenhouse.io/ethoslife/jobs/8981177002 | Ethos | Senior Product Manager, Cross Sell | posted=2026-12-16
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

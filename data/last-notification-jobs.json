@@ -1,61 +1,40 @@
 {
-  "generated_at": "2026-12-17T16:38:30.598Z",
+  "generated_at": "2026-12-18T09:40:29.935Z",
   "jobs": [
     {
       "n": 1,
-      "title": "Senior Product Manager",
-      "company": "Microsoft",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://www.linkedin.com/jobs/view/4503715591"
+      "title": "Staff Product Manager - Continuous Deployment ",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002"
     },
     {
       "n": 2,
-      "title": "Senior Product Manager, AI Portfolio, Product, & Value",
-      "company": "Sensata Technologies",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4479295351"
+      "title": "Principal Product Manager",
+      "company": "Twilio",
+      "location": "Remote - Colombia",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8499302"
     },
     {
       "n": 3,
-      "title": "Product Manager - Comet",
-      "company": "WebPros",
+      "title": "Product Manager, Data Platform",
+      "company": "Jobgether",
       "location": "India",
-      "url": "https://www.linkedin.com/jobs/view/4465007101"
+      "url": "https://jobs.lever.co/jobgether/578698bd-13cf-45f7-9744-c55bb242e3e7"
     },
     {
       "n": 4,
-      "title": "Staff Product Manager - Cards(Banking)",
-      "company": "Candescent",
-      "location": "Greater Bengaluru Area",
-      "url": "https://www.linkedin.com/jobs/view/4501696852"
+      "title": "Senior Product Manager (Mobile)",
+      "company": "Jobgether",
+      "location": "India",
+      "url": "https://jobs.lever.co/jobgether/a17cdcdb-3967-4078-8a08-ba26a643544c"
     },
     {
       "n": 5,
-      "title": "GM - Product Manager",
-      "company": "Vodafone",
-      "location": "Pune Division, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4501698864"
-    },
-    {
-      "n": 6,
-      "title": "Product Manager for Modular Switches",
-      "company": "LinkedIn India Senior PM",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4499958681"
-    },
-    {
-      "n": 7,
-      "title": "Product Manager - Business Banking & Payment Rails (Money Movement)",
-      "company": "Candescent",
-      "location": "Greater Bengaluru Area",
-      "url": "https://www.linkedin.com/jobs/view/4501696851"
-    },
-    {
-      "n": 8,
-      "title": "Product Manager UC and Collaboration",
-      "company": "BT Group",
-      "location": "Delhi, India",
-      "url": "https://www.linkedin.com/jobs/view/4502015127"
+      "title": "Senior Product Manager, Payments",
+      "company": "Toast",
+      "location": "Remote - US",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8498938"
     }
   ]
 }

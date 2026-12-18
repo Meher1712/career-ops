@@ -7261,6 +7261,12 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4501696851 | Candescent | Product Manager - Business Banking & Payment Rails (Money Movement) | posted=2026-12-17
 - [ ] https://www.linkedin.com/jobs/view/4502015127 | BT Group | Product Manager UC and Collaboration | posted=2026-12-17
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8982507002 | GitLab | Staff Product Manager - Continuous Deployment  | posted=2026-12-18
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8499302 | Twilio | Principal Product Manager | posted=2026-12-17
+- [ ] https://jobs.lever.co/jobgether/578698bd-13cf-45f7-9744-c55bb242e3e7 | Jobgether | Product Manager, Data Platform | posted=2026-12-18
+- [ ] https://jobs.lever.co/jobgether/a17cdcdb-3967-4078-8a08-ba26a643544c | Jobgether | Senior Product Manager (Mobile) | posted=2026-12-18
+- [ ] https://careers.toasttab.com/jobs?gh_jid=8498938 | Toast | Senior Product Manager, Payments | posted=2026-12-17
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

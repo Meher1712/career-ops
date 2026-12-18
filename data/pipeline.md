@@ -7267,6 +7267,13 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.lever.co/jobgether/a17cdcdb-3967-4078-8a08-ba26a643544c | Jobgether | Senior Product Manager (Mobile) | posted=2026-12-18
 - [ ] https://careers.toasttab.com/jobs?gh_jid=8498938 | Toast | Senior Product Manager, Payments | posted=2026-12-17
 
+- [ ] https://www.linkedin.com/jobs/view/4504104870 | Microsoft | Sr Product Manager | posted=2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/4503973251 | ServiceNow | Staff Inbound Product Manager | posted=2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/4504127025 | Fidelity Investments | Product Manager - Digital Assets Trading | posted=2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/4502535755 | Baxter International Inc. | Senior Specialist, IT (Data Product Owner) | posted=2026-12-18
+- [ ] https://www.linkedin.com/jobs/view/4502952335 | We4X | 4X builder | posted=2026-12-18
+- [ ] https://job-boards.greenhouse.io/capco/jobs/8473937 | Capco | Product Owner - Data Science/AI | posted=2026-12-18
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

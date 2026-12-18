@@ -7274,6 +7274,9 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4502952335 | We4X | 4X builder | posted=2026-12-18
 - [ ] https://job-boards.greenhouse.io/capco/jobs/8473937 | Capco | Product Owner - Data Science/AI | posted=2026-12-18
 
+- [ ] https://www.linkedin.com/jobs/view/4502554573 | Walmart Global Tech India | PRINCIPAL, PRODUCT MANAGER | posted=2026-12-18
+- [ ] https://job-boards.greenhouse.io/capco/jobs/8473938 | Capco | Product Owner - Data Science/AI | posted=2026-12-18
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

@@ -7283,6 +7283,14 @@ Pune, India | posted=2026-06-28
 
 - [ ] https://www.linkedin.com/jobs/view/4504535281 | Cornerstone OnDemand | Senior Product Manager | posted=2026-12-20
 
+- [ ] https://www.linkedin.com/jobs/view/4503664608 | Ubiqedge | Senior Product Manager | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4504581296 | Merck Life Science | Global Product Manager | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4504568900 | ServiceNow | Sr Inbound Product Manager - Product Mgmt Mgr - Inbound | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4503675086 | BotLab Dynamics | Product Manager-Hardware & UAV Systems | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4503673232 | IDFC FIRST Bank | Product Manager-Commercial Vehicles | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4504582471 | Acara Solutions India, An Aleron Company | Head of Product Management | posted=2026-12-21
+- [ ] https://jobs.lever.co/jobgether/5335d0d6-0b60-4665-ab6a-b4178abc1253 | Jobgether | Senior Technical Product Manager - CS & Trust & Safety | posted=2026-12-21
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

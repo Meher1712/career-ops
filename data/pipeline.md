@@ -7291,6 +7291,14 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4504582471 | Acara Solutions India, An Aleron Company | Head of Product Management | posted=2026-12-21
 - [ ] https://jobs.lever.co/jobgether/5335d0d6-0b60-4665-ab6a-b4178abc1253 | Jobgether | Senior Technical Product Manager - CS & Trust & Safety | posted=2026-12-21
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8993229002 | GitLab | Staff Product Manager, Secrets Manager | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4504010674 | Philips | Product Manager | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4504060511 | Equifax | Technical Product Owner - Career | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4501485122 | Holiday Tribe | Product Manager - Category & Growth | posted=2026-12-21
+- [ ] https://www.okta.com/company/careers/job-listing/?gh_jid=8498051 | Okta | Staff Product Manager | posted=2026-12-21
+- [ ] https://jobs.ashbyhq.com/telus-digital/b0772c12-3c37-4641-a9e1-67467b2ce928 | TELUS Digital | Head of Product – AI & Data Platforms | posted=2026-12-21
+- [ ] https://jobs.lever.co/jobgether/969ba88c-d55f-4693-ad11-f09fefa1466d | Jobgether | Staff Product Manager - Continuous Deployment | posted=2026-12-21
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

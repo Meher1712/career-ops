@@ -1,12 +1,54 @@
 {
-  "generated_at": "2026-12-20T20:06:47.759Z",
+  "generated_at": "2026-12-21T10:40:27.597Z",
   "jobs": [
     {
       "n": 1,
       "title": "Senior Product Manager",
-      "company": "Cornerstone OnDemand",
+      "company": "Ubiqedge",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4503664608"
+    },
+    {
+      "n": 2,
+      "title": "Global Product Manager",
+      "company": "Merck Life Science",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4504581296"
+    },
+    {
+      "n": 3,
+      "title": "Sr Inbound Product Manager - Product Mgmt Mgr - Inbound",
+      "company": "ServiceNow",
       "location": "Hyderabad, Telangana, India",
-      "url": "https://www.linkedin.com/jobs/view/4504535281"
+      "url": "https://www.linkedin.com/jobs/view/4504568900"
+    },
+    {
+      "n": 4,
+      "title": "Product Manager-Hardware & UAV Systems",
+      "company": "BotLab Dynamics",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://www.linkedin.com/jobs/view/4503675086"
+    },
+    {
+      "n": 5,
+      "title": "Product Manager-Commercial Vehicles",
+      "company": "IDFC FIRST Bank",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4503673232"
+    },
+    {
+      "n": 6,
+      "title": "Head of Product Management",
+      "company": "Acara Solutions India, An Aleron Company",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4504582471"
+    },
+    {
+      "n": 7,
+      "title": "Senior Technical Product Manager - CS & Trust & Safety",
+      "company": "Jobgether",
+      "location": "India",
+      "url": "https://jobs.lever.co/jobgether/5335d0d6-0b60-4665-ab6a-b4178abc1253"
     }
   ]
 }

@@ -7303,6 +7303,14 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4503185097 | Crowe Capabilities Center – India | Product Owner | posted=2026-12-22
 - [ ] https://jobs.lever.co/jobgether/425bbf75-8928-4607-bf25-ce487a3e799d | Jobgether | Head of Product | posted=2026-12-22
 
+- [ ] https://www.linkedin.com/jobs/view/4503530514 | Johnson Controls | Product Manager, Air Handling Units | posted=2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/4503532325 | Johnson Controls | Product Owner III | posted=2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/4505430363 | Aramex | Freight Product Manager - Ocean Freight | posted=2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/4503522421 | EY | Product Management - with AI background | posted=2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/4503540079 | Oracle | Director, Product Management | posted=2026-12-22
+- [ ] https://www.linkedin.com/jobs/view/4505439302 | geidea | CP Product Owner | posted=2026-12-22
+- [ ] https://jobs.lever.co/netomi/394447dc-b950-40bb-b4f1-a500cec31607 | Netomi | Senior Product Manager | posted=2026-12-22
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

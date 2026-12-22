@@ -7299,6 +7299,10 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.ashbyhq.com/telus-digital/b0772c12-3c37-4641-a9e1-67467b2ce928 | TELUS Digital | Head of Product – AI & Data Platforms | posted=2026-12-21
 - [ ] https://jobs.lever.co/jobgether/969ba88c-d55f-4693-ad11-f09fefa1466d | Jobgether | Staff Product Manager - Continuous Deployment | posted=2026-12-21
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8987314002 | GitLab | Principal Product Manager, AI Software Factory | posted=2026-12-21
+- [ ] https://www.linkedin.com/jobs/view/4503185097 | Crowe Capabilities Center – India | Product Owner | posted=2026-12-22
+- [ ] https://jobs.lever.co/jobgether/425bbf75-8928-4607-bf25-ce487a3e799d | Jobgether | Head of Product | posted=2026-12-22
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

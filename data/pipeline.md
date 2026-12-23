@@ -7313,6 +7313,16 @@ Pune, India | posted=2026-06-28
 
 - [ ] https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9 | Meesho | Product Manager II - Ranking | posted=2026-12-16
 
+- [ ] https://www.linkedin.com/jobs/view/4503816937 | HYCU, Inc. | Senior Product Manager | posted=2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/4504909247 | QSC | Product Manager Lead - Technology | posted=2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/4504903344 | Southwest Airlines India Global Innovation Center | Senior Product Owner | posted=2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/4496775322 | Solventum | Product Owner | posted=2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/4504907250 | Southwest Airlines India Global Innovation Center | Product Owner - C360 AWS Integration | posted=2026-12-23
+- [ ] https://www.linkedin.com/jobs/view/4504902621 | Staffnix | Product Manager Fintech Top IIM only eligible | posted=2026-12-23
+- [ ] https://jobs.lever.co/jobgether/41a28258-8b1d-43b1-a533-10ad270a4206 | Jobgether | Senior Product Manager | posted=2026-12-23
+- [ ] https://jobs.lever.co/jobgether/32a76fbd-2d3d-4d5d-8b01-da842bf78c52 | Jobgether | Senior Product Manager - Partner Experience | posted=2026-12-23
+- [ ] https://job-boards.greenhouse.io/jazzx-ai/jobs/5519142008 | JazzX AI | Technical Product Manager, Commercial Lending | posted=2026-12-23
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

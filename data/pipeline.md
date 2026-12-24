@@ -7333,6 +7333,9 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4497851741 | Nasuni | Senior Solutions Product Manager | posted=2026-12-24
 - [ ] https://www.linkedin.com/jobs/view/4496993839 | General Mills | Product Owner, Analytics Engine Optimization | posted=2026-12-24
 
+- [ ] https://www.linkedin.com/jobs/view/4501319023 | Target in India | Sr Product manager | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4504226324 | Siemens Healthineers | Technical Product Manager (Serviceability and Software Distribution) | posted=2026-12-24
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

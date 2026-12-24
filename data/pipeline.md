@@ -7323,6 +7323,16 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.lever.co/jobgether/32a76fbd-2d3d-4d5d-8b01-da842bf78c52 | Jobgether | Senior Product Manager - Partner Experience | posted=2026-12-23
 - [ ] https://job-boards.greenhouse.io/jazzx-ai/jobs/5519142008 | JazzX AI | Technical Product Manager, Commercial Lending | posted=2026-12-23
 
+- [ ] https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a | Meesho | Product Manager II - Mall | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4497614995 | Visteon Corporation | Technical Product Manager – ADAS and Autonomous | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4504976789 | Cloudwick | Senior Product Manager | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4504980672 | Jobaaj.com | Product Manager J109 | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4504980692 | IDFC FIRST Bank | Senior Product Manager-Personal Loan | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4497669636 | Salesforce | Product Management Director, AI SRE and Event Intelligence | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4504971919 | Jobaaj.com | Technical Product Manager J105 | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4497851741 | Nasuni | Senior Solutions Product Manager | posted=2026-12-24
+- [ ] https://www.linkedin.com/jobs/view/4496993839 | General Mills | Product Owner, Analytics Engine Optimization | posted=2026-12-24
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

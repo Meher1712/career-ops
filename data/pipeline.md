@@ -7341,6 +7341,10 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4506340553 | Evolute Group | Sr. Executive – Business Product Management | posted=2026-12-25
 - [ ] https://www.linkedin.com/jobs/view/4506338596 | Razorpay | Product Manager II - AI | posted=2026-12-25
 
+- [ ] https://www.linkedin.com/jobs/view/4498282818 | Bottomline | Product Manager | posted=2026-12-25
+- [ ] https://www.linkedin.com/jobs/view/4504265725 | GSK | Associate Director, Product Owner - Compliance | posted=2026-12-25
+- [ ] https://www.linkedin.com/jobs/view/4504270540 | Weaver | AI-Native Platform and Product Builder - Mumbai | posted=2026-12-25
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

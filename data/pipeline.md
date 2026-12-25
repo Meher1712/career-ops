@@ -7336,6 +7336,11 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4501319023 | Target in India | Sr Product manager | posted=2026-12-24
 - [ ] https://www.linkedin.com/jobs/view/4504226324 | Siemens Healthineers | Technical Product Manager (Serviceability and Software Distribution) | posted=2026-12-24
 
+- [ ] https://www.linkedin.com/jobs/view/4495773931 | Sumo Logic | Senior Product Manager I | posted=2026-12-25
+- [ ] https://www.linkedin.com/jobs/view/4505233799 | Synechron | Product Owner | posted=2026-12-25
+- [ ] https://www.linkedin.com/jobs/view/4506340553 | Evolute Group | Sr. Executive – Business Product Management | posted=2026-12-25
+- [ ] https://www.linkedin.com/jobs/view/4506338596 | Razorpay | Product Manager II - AI | posted=2026-12-25
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

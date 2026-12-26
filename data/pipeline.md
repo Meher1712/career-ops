@@ -7345,6 +7345,10 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4504265725 | GSK | Associate Director, Product Owner - Compliance | posted=2026-12-25
 - [ ] https://www.linkedin.com/jobs/view/4504270540 | Weaver | AI-Native Platform and Product Builder - Mumbai | posted=2026-12-25
 
+- [ ] https://www.linkedin.com/jobs/view/4490580495 | Freshworks | Staff Product Manager | posted=2026-12-26
+- [ ] https://www.linkedin.com/jobs/view/4490304986 | Aptiv | Product Owner-ADAS Feature Function – Work Time - 6 PM to 3 AM | posted=2026-12-26
+- [ ] https://www.linkedin.com/jobs/view/4505269968 | YesMadam | Director of Product | posted=2026-12-26
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

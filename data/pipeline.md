@@ -7349,6 +7349,8 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4490304986 | Aptiv | Product Owner-ADAS Feature Function – Work Time - 6 PM to 3 AM | posted=2026-12-26
 - [ ] https://www.linkedin.com/jobs/view/4505269968 | YesMadam | Director of Product | posted=2026-12-26
 
+- [ ] https://www.linkedin.com/jobs/view/4506658050 | Evolute Group | Manager_Business Product Management | posted=2026-12-27
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

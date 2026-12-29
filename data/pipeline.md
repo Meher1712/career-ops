@@ -7355,6 +7355,22 @@ Pune, India | posted=2026-06-28
 
 - [ ] https://job-boards.greenhouse.io/zscaler/jobs/5336490007 | Zscaler | Staff Product Manager | posted=2026-12-28
 
+- [ ] https://www.linkedin.com/jobs/view/4507025369 | Razorpay | Product Manager II - Rize | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4499812453 | Visa | Manager, Product Management | AI/ML & Generative AI Platforms | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4507017947 | Light & Wonder | ADVANCED PRODUCT MANAGER | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4507022617 | Dr. Reddy's Laboratories | Principal Product Manager - MES | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4505882046 | IDFC FIRST Bank | Product Manager-Retail SME (LAP) | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4502712368 | Target in India | Director, Product Management – Enterprise Data Platform | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4505866743 | Photon | Technical Product Manager | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4505874313 | Rekruton Global IT Services | Senior Product Manager - Platform (AdTech) | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4498407735 | Couchbase | Sr Product Manager | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4482949258 | Visteon Corporation | Senior Software Product Owner | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4483536786 | Aptiv | Software Download OTA Product owner | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4505881022 | Razorpay | Product Manager II | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4505879133 | RITWIK FINANCE ENTERPRISES PVT LTD | Product Manager | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4496495376 | Tech Data APAC | National Product Manager- Software | posted=2026-12-29
+- [ ] https://www.linkedin.com/jobs/view/4498478888 | Blackbaud India | Sr. Manager, Product Management - Payments | posted=2026-12-29
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

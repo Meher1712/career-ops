@@ -7371,6 +7371,15 @@ Pune, India | posted=2026-06-28
 - [ ] https://www.linkedin.com/jobs/view/4496495376 | Tech Data APAC | National Product Manager- Software | posted=2026-12-29
 - [ ] https://www.linkedin.com/jobs/view/4498478888 | Blackbaud India | Sr. Manager, Product Management - Payments | posted=2026-12-29
 
+- [ ] https://www.linkedin.com/jobs/view/4491131883 | Visteon Corporation | Technical Product Manager - Smart Cabin | posted=2026-12-30
+- [ ] https://www.linkedin.com/jobs/view/4506503930 | AppSquadz | Product Manager | posted=2026-12-30
+- [ ] https://www.linkedin.com/jobs/view/4490453313 | Bridgestone Americas | Product Owner | posted=2026-12-30
+- [ ] https://www.linkedin.com/jobs/view/4500015458 | MSD | Specialist, Product Management – Forecasting Products | posted=2026-12-30
+- [ ] https://www.linkedin.com/jobs/view/4500025252 | MSD | Senior Specialist, Product Management – Forecasting Products | posted=2026-12-30
+- [ ] https://www.linkedin.com/jobs/view/4494809818 | Astral Adhesives | Product Manager | posted=2026-12-30
+- [ ] https://jobs.lever.co/jobgether/d3414e1b-ae62-49c4-a63f-2c3b2a3cc850 | Jobgether | Senior Product Manager - Enterprise Products | posted=2026-12-30
+- [ ] https://jobs.lever.co/jobgether/e603ecf8-2254-40bb-a3a6-069c28849544 | Jobgether | Sr. Product Manager (IVR/VoIP/AI/ML) | posted=2026-12-30
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z

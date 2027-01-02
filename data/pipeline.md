@@ -7380,6 +7380,14 @@ Pune, India | posted=2026-06-28
 - [ ] https://jobs.lever.co/jobgether/d3414e1b-ae62-49c4-a63f-2c3b2a3cc850 | Jobgether | Senior Product Manager - Enterprise Products | posted=2026-12-30
 - [ ] https://jobs.lever.co/jobgether/e603ecf8-2254-40bb-a3a6-069c28849544 | Jobgether | Sr. Product Manager (IVR/VoIP/AI/ML) | posted=2026-12-30
 
+- [ ] https://www.linkedin.com/jobs/view/4500176302 | Fanatics | Senior Product Manager(Personalization & Data) | posted=2027-01-02
+- [ ] https://www.linkedin.com/jobs/view/4492421260 | Aptiv | FuSa SW Product Owner | posted=2027-01-02
+- [ ] https://www.linkedin.com/jobs/view/4492463343 | IQ-EQ | DMS Product Owner (Sharepoint Online) | posted=2027-01-02
+- [ ] https://www.linkedin.com/jobs/view/4501338957 | Toast | Senior Product Manager, New Ventures | posted=2027-01-02
+- [ ] https://www.linkedin.com/jobs/view/4462814845 | Infineon Technologies | Product Owner Digital Product Experience | posted=2027-01-02
+- [ ] https://www.linkedin.com/jobs/view/4499144391 | UST | Lead I - Product Management | posted=2027-01-02
+- [ ] https://www.linkedin.com/jobs/view/4499137858 | Capgemini | FBS Product Owner (Guidewire - Commercial) | posted=2027-01-02
+
 ## LinkedIn Scan — 2026-05-16 (PM & AI PM, India/Remote)
 
 - [x] https://www.linkedin.com/jobs/view/4413541350/ | Indegene | Gen AI Product Lead — Bengaluru, Karnataka, India | posted=2026-05-14 | posted_ts=2026-05-14T01:00Z
